@@ -1,3 +1,5 @@
+> Imported copy of [ms-iot/iot-adk-addonkit](https://github.com/ms-iot/iot-adk-addonkit) by ms-iot, kept for reference.
+
 # iot-adk-addonkit
 
 This project contains powershell scripts for package creation and image creation process. Users are expected to have ADK and Windows 10 IoT Core OS packages installed to make use of this. To be able to create images, Users should also get the BSPs corresponding to the hardware. Target audience is OEM’s and Maker Pro’s who want to manage multiple images and updates.
